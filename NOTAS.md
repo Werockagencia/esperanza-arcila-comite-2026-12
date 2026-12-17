@@ -49,3 +49,13 @@ Reglas cumplidas: fotos de producto siempre como lámina 3:4 completa (sin recor
 6. Datos que el Informe Nº 06 sigue marcando "por confirmar" no se usaron: gasto final, conteo final de la encuesta, valor de las 2 libretas y del León. El 7 de 13 y el 4 de 13 son del conteo del 12 dic, 8:30 p. m.
 7. El anuncio de 15 segundos es un mockup con una foto de Esperanza pintando y un guion de 4 cuadros. El video real se arma con cortes del material de la sesión (Video) y no está hecho.
 8. Los precios redondos del combo ya traen un poco más del 10 % de descuento (por ejemplo $155.000 contra $155.250). Decide Esperanza.
+
+## Actualización del 17 de diciembre, 12:05 (orden de Dirección)
+- Pantalla nueva «Plan de esta semana» (`#s0`, entre la portada y la pantalla 1; en el menú se llama «Ahora»). Las demás pantallas no cambiaron de contenido; solo el índice de portada suma la tarjeta «Nuevo» y el menú se apretó un poco para que quepa.
+- Estrategia de una página: `ESTRATEGIA-SEMANA-NAVIDAD.md`.
+- Fotos nuevas en `assets/fotos/`: `pieza-perro-sentado.webp`, `pieza-galgo.webp`, `pieza-elefante.webp`, `pieza-elefante-multicolor.webp` (reveladas desde `catalogo-navidad-2026/img/hq`).
+- Respaldo de lo anterior para deshacer: `_respaldo/2026-12-17-antes-pantalla-semana/` (ver `LEEME.txt`).
+- Revisada a 1366 px y a 390 px sin desborde horizontal.
+- Anuncios de esta semana: `anuncios-libreta-dic-2026/ronda-2-navidad-perros-elefantes/` (27 PNG).
+- 2:25 p. m., corrección de David: Esperanza pinta a pedido. Se quitó «solo se pautan las listas», el modelo es «la pinto para ti» con cupo de Navidad, y las preguntas del comité pasan a ser cuatro (días por figura, cupo antes del 24, fecha límite, anticipo). Respaldo previo en `_respaldo/2026-12-17-antes-pantalla-semana/*-antes-correccion-1425.*`.
+- 3 p. m. aprox.: video primero en cada conjunto (video de Esperanza pintando como anuncio principal, imágenes como variantes). La prueba se sigue midiendo por conjunto.

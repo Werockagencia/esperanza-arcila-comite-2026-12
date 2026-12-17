@@ -1,0 +1,1 @@
+Copia de index.html, _generar.cjs y NOTAS.md antes de agregar la pantalla 'Plan de esta semana' (17 dic 2026, Diseño). Para deshacer: copiar estos tres archivos de vuelta a comite-17-dic/.

@@ -245,7 +245,7 @@ const capBox = (id, title, text) => `<div class="capbox"><div class="caphead"><h
 
 /* =====================  PANTALLAS  ===================== */
 const nav = [
-  ['inicio', 'Inicio'], ['s1', '1 · Dónde estamos'], ['s2', '2 · Libreta $45.000'], ['s3', '3 · Navidad con las piezas'],
+  ['inicio', 'Inicio'], ['s0', 'Nuevo · Plan de esta semana'], ['s1', '1 · Dónde estamos'], ['s2', '2 · Libreta $45.000'], ['s3', '3 · Navidad con las piezas'],
   ['s4', '4 · Look and feel'], ['s5', '5 · Enero'], ['s6', '6 · Decisiones'], ['s7', '7 · Cierre'],
 ];
 
@@ -258,7 +258,7 @@ const cover = `
   <h1>Dos campañas para<br>vender en diciembre,<br>y una para enero.</h1>
   <p class="lead">Comité de Esperanza Arcila, Diego Garzón y We Rock. Es un borrador para decidir hoy: nada se publica, se paga ni se envía sin el OK de Esperanza.</p>
   <div class="idx">
-   ${nav.slice(1).map(([id, l], i) => `<a href="#${id}" class="idxc" style="--c:${['#0E8C7D', '#C42670', '#5C1F2E', '#7A3E9A', '#3E7CC0', '#C24A0A', '#0E8C7D'][i]}"><b>${l.split(' · ')[0]}</b><span>${l.split(' · ')[1]}</span></a>`).join('')}
+   ${nav.slice(1).map(([id, l], i) => `<a href="#${id}" class="idxc" style="--c:${['#9A6A12', '#0E8C7D', '#C42670', '#5C1F2E', '#7A3E9A', '#3E7CC0', '#C24A0A', '#0E8C7D'][i]}"><b>${l.split(' · ')[0]}</b><span>${l.split(' · ')[1]}</span></a>`).join('')}
   </div>
   <p class="small foot">Preparado por We Rock · Usa las flechas del teclado ← → para pasar de pantalla.</p>
  </div>
@@ -285,6 +285,66 @@ const s1 = `
    </ul>
   </div>
   <p class="note-line">Las 2 ventas de la página llegaron por entrada directa y por Google. No son resultado de los anuncios y no se cuentan como tal.</p>
+ </div>
+</section>`;
+
+
+/* ---------- pantalla nueva del 17 dic: plan de esta semana (ver ESTRATEGIA-SEMANA-NAVIDAD.md) ---------- */
+const FIG = [
+  { n: 'Árbol de Navidad', f: 'pieza-arbol', p: 127500, g: 'A' }, { n: 'Media Luna Navideña', f: 'pieza-media-luna', p: 127500, g: 'A' },
+  { n: 'Perro Sentado', f: 'pieza-perro-sentado', p: 190000, g: 'P' }, { n: 'Galgo', f: 'pieza-galgo', p: 190000, g: 'P' },
+  { n: 'Elefante', f: 'pieza-elefante', p: 150000, g: 'E' }, { n: 'Elefante Multicolor', f: 'pieza-elefante-multicolor', p: 147500, g: 'E' },
+];
+const figCard = x => `<figure><div class="lam34"><img src="${F(x.f)}" alt="${x.n} pintado a mano en madera"></div><figcaption><b>${x.n}</b><span class="pr">${money(x.p)}</span></figcaption></figure>`;
+const s0 = `
+<section class="pan alt" id="s0" data-sec="s0">
+ <div class="wrap">
+  <div class="sechead" style="--c:#9A6A12"><span class="stag"><i>N</i>Actualización del 17 de diciembre · Plan de esta semana</span><h2>Esta semana se pautan<br>las figuras de Navidad</h2><p class="lead">Las 24 libretas llegan el 23 a las 3 p. m.: ya no pueden ser lo que se pauta. Se mantiene la idea de Diego (precio visible, combos, pauta y remarketing a los 101), pero se muestran figuras pintadas a mano y <b>a pedido</b>: “la pinto para ti”. Las piezas de la pauta las escogió David y no dependen de inventario. Precios de la tienda en vivo, consultados hoy.</p></div>
+  <div class="wk">
+   <div class="card wkA">
+    <span class="wkt">Campaña A · la principal</span>
+    <h3>Navidad: un regalo pintado a pedido por la artista, con entrega antes de Navidad</h3>
+    <div class="figs2">${FIG.filter(x => x.g === 'A').map(figCard).join('')}</div>
+    <ul class="ticks tight">
+     <li><b>Video primero:</b> el anuncio principal es un video de Esperanza pintando; estas imágenes van como variantes de apoyo.</li>
+     <li><b>Entrega en mano el 23 y 24</b> en Cajicá, Chía y Bogotá. Fuera de la Sabana no se promete nada antes de Navidad.</li>
+     <li><b>A pedido, con cupo de Navidad:</b> las que Esperanza alcance a pintar antes del 24. Cuando se llena el cupo, la entrega pasa a enero y se dice en el chat antes de cobrar. En los anuncios: “Pinto a pedido · entrega el 23 y 24 · cupos limitados”.</li>
+     <li><b>La libreta, solo como combo:</b> Árbol más libreta Árbol, $155.000 (por separado $172.500). La libreta llega el 23 por la tarde; si no alcanza, pasa a enero.</li>
+     <li class="flagli">Fecha límite de pedido: sale de los días que tarda cada figura y del cupo (preguntas de hoy).</li>
+    </ul>
+   </div>
+   <div class="card wkB">
+    <span class="wkt">Prueba B · perros contra elefantes</span>
+    <h3>Dos conjuntos parejos: mismo presupuesto, mismo público, y en cada uno un video de Esperanza pintando con las imágenes de apoyo</h3>
+    <div class="figs4">${FIG.filter(x => x.g !== 'A').map(figCard).join('')}</div>
+    <div class="rule72"><b>Regla de decisión a las 72 horas</b> (sale el viernes 18 a las 10 a. m., se decide el lunes 21 a las 10 a. m.): gana el conjunto con <b>menor costo por conversación de WhatsApp</b>. Si la diferencia es menor al 15 %, gana el que tenga más conversaciones. El otro se apaga y el ganador se lleva todo el presupuesto de la prueba hasta el 24.</div>
+    <p class="small">Los elefantes cuestan unos $40.000 menos que los perros: la prueba mide qué animal, a su precio, hace escribir más barato. Esperanza anota además cuántas conversaciones terminan en venta. Perros y elefantes comparten el cupo de Navidad: si se pasa, la entrega es en enero.</p>
+   </div>
+  </div>
+  <div class="grid2 wk2">
+   <div class="card">
+    <h3>Pauta en Meta · propuesta, decide Esperanza</h3>
+    <p><b>Video primero:</b> en cada conjunto (Navidad, perros, elefantes) el anuncio principal es un video de Esperanza pintando, en 4:5 y 9:16; las imágenes estáticas van como variantes y Meta reparte entre ellas. La prueba se mide por conjunto, no por anuncio.</p>
+    <p>Objetivo: conversaciones de WhatsApp. Público frío: mujeres de 45 a 64 años en Bogotá, Chía y Cajicá, arte y decoración (el mismo para A y para B). Remarketing: quienes escribieron, visitaron la tienda o interactuaron en 365 días. Y un mensaje personal a cada uno de los 101, gratis.</p>
+    <table class="mini"><tbody>
+     <tr><td>Campaña A, Navidad, al día</td><td>$12.000</td></tr>
+     <tr><td>Prueba B, al día: $5.000 por conjunto; desde el 21, todo al ganador</td><td>$10.000</td></tr>
+     <tr><td>Remarketing, Árbol y Media Luna, al día</td><td>$3.000</td></tr>
+     <tr class="tot"><td>Total, 18 al 24 de diciembre ($25.000 al día)</td><td>$175.000</td></tr>
+    </tbody></table>
+    <p class="small">Con el tope de $150.000 ya hablado: $21.000 al día ($147.000). Las ventas de la página web no se cuentan como retorno de la pauta.</p>
+   </div>
+   <div class="card">
+    <h3>Preguntas para hoy</h3>
+    <ol class="qs">
+     <li>¿Cuántos días tarda en pintar cada figura?</li>
+     <li>¿Cuántas alcanza a pintar antes del 24? Ese es el cupo de Navidad.</li>
+     <li>Con eso, ¿cuál es la fecha límite de pedido?</li>
+     <li>¿Pide anticipo, y de cuánto?</li>
+    </ol>
+   </div>
+  </div>
+  <p class="note-line">Anuncios listos para revisar: 9 conceptos en 4:5, 1:1 y 9:16 (27 piezas), en anuncios-libreta-dic-2026/ronda-2-navidad-perros-elefantes. Estrategia completa en ESTRATEGIA-SEMANA-NAVIDAD.md.</p>
  </div>
 </section>`;
 
@@ -644,7 +704,7 @@ b{font-weight:800}
 .nav .br img{width:38px;height:auto}
 .nav ul{list-style:none;display:flex;gap:6px;overflow-x:auto;scrollbar-width:none;flex:1;justify-content:flex-end}
 .nav ul::-webkit-scrollbar{display:none}
-.nav a{display:block;white-space:nowrap;text-decoration:none;color:var(--ink2);font:700 18px/1 var(--sans);padding:12px 13px;border-radius:999px}
+.nav a{display:block;white-space:nowrap;text-decoration:none;color:var(--ink2);font:700 18px/1 var(--sans);padding:12px 10px;border-radius:999px}
 .nav a:hover{background:var(--paper)}
 .nav a.on{background:var(--ink);color:var(--cream)}
 .nav a:focus-visible,.idxc:focus-visible,summary:focus-visible,button:focus-visible,.mk:focus-visible{outline:3px solid var(--blue);outline-offset:2px}
@@ -665,7 +725,7 @@ b{font-weight:800}
 .cv-top{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap;margin-bottom:26px}
 .cv-logo{height:70px;width:auto}
 .cover h1{margin-bottom:20px}
-.idx{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px;margin:28px 0 18px}
+.idx{display:grid;grid-template-columns:repeat(auto-fit,minmax(128px,1fr));gap:12px;margin:28px 0 18px}
 .idxc{display:flex;flex-direction:column;gap:6px;text-decoration:none;color:var(--ink);background:var(--white);border:1.5px solid var(--line);border-top:7px solid var(--c);border-radius:14px;padding:16px 18px;transition:transform .15s}
 .idxc:hover{transform:translateY(-3px)}
 .idxc b{font:700 30px/1 var(--serif);color:var(--c)}
@@ -914,6 +974,26 @@ summary em{font:700 18px/1 var(--sans);font-style:normal;color:var(--muted);marg
  .mini tr{display:flex;justify-content:space-between;padding:6px 0}
  .mini td{display:block}
 }
+
+/* N · plan de esta semana */
+.wk{display:grid;grid-template-columns:1fr 1.25fr;gap:24px;align-items:stretch}
+.wk .card{margin-bottom:0;display:flex;flex-direction:column}
+.wkt{display:inline-block;align-self:flex-start;font:800 16px/1 var(--sans);letter-spacing:.08em;text-transform:uppercase;color:#fff;background:var(--wine);padding:9px 12px;border-radius:8px;margin-bottom:12px}
+.wkB .wkt{background:var(--purple)}
+.figs2,.figs4{display:grid;gap:12px;margin:6px 0 4px}
+.figs2{grid-template-columns:repeat(2,1fr)}.figs4{grid-template-columns:repeat(4,1fr)}
+.figs2 figure,.figs4 figure{margin:0}
+.figs2 figcaption,.figs4 figcaption{margin-top:8px;font-size:17px;line-height:1.3}
+.figs2 figcaption b,.figs4 figcaption b{display:block;font:600 19px/1.15 var(--serif);margin-bottom:4px}
+.figs2 .pr,.figs4 .pr{display:inline-block;background:var(--wine);color:#fff;font:800 17px/1 var(--sans);padding:7px 9px;border-radius:7px}
+.figs4 .pr{background:var(--purple)}
+#s0 .ticks li::before{background:var(--wine)}
+.rule72{margin-top:14px;background:#F3EAF7;border-left:6px solid var(--purple);border-radius:8px;padding:14px 16px;font-size:18px;line-height:1.45}
+.wk2{margin-top:24px}
+.wk>*,.wk2>*{min-width:0}
+.qs{padding-left:24px;display:flex;flex-direction:column;gap:8px;font-size:18px;line-height:1.4}
+@media (max-width:1000px){.wk{grid-template-columns:1fr}}
+@media (max-width:640px){.figs4{grid-template-columns:repeat(2,1fr)}}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.idxc{transition:none}}
 `;
 
@@ -959,10 +1039,11 @@ const html = `<!DOCTYPE html>
 <body>
 <nav class="nav" aria-label="Secciones de la presentación">
  <div class="br"><img src="assets/logo-mark.png" alt=""><span>Comité 17 dic</span></div>
- <ul>${nav.map(([id, l]) => `<li><a href="#${id}" data-s="${id}">${({inicio:'Inicio',s1:'1 Dónde estamos',s2:'2 Libreta $45.000',s3:'3 Navidad',s4:'4 Look and feel',s5:'5 Enero',s6:'6 Decisiones',s7:'7 Cierre'})[id]}</a></li>`).join('')}</ul>
+ <ul>${nav.map(([id, l]) => `<li><a href="#${id}" data-s="${id}">${({inicio:'Inicio',s0:'Ahora',s1:'1 Dónde estamos',s2:'2 Libreta $45.000',s3:'3 Navidad',s4:'4 Look and feel',s5:'5 Enero',s6:'6 Decisiones',s7:'7 Cierre'})[id]}</a></li>`).join('')}</ul>
 </nav>
 <main>
 ${cover}
+${s0}
 ${s1}
 ${s2a}
 ${s2b}
