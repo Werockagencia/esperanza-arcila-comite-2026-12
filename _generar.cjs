@@ -299,11 +299,11 @@ const figCard = x => `<figure><div class="lam34"><img src="${F(x.f)}" alt="${x.n
 const s0 = `
 <section class="pan alt" id="s0" data-sec="s0">
  <div class="wrap">
-  <div class="sechead" style="--c:#9A6A12"><span class="stag"><i>N</i>Actualización del 17 de diciembre · Plan de esta semana</span><h2>Esta semana se pautan<br>las figuras de Navidad</h2><p class="lead">Las 24 libretas llegan el 23 a las 3 p. m.: ya no pueden ser lo que se pauta. Se mantiene la idea de Diego (precio visible, combos, pauta y remarketing a los 101), pero se muestran figuras pintadas a mano y <b>a pedido</b>: “la pinto para ti”. Las piezas de la pauta las escogió David y no dependen de inventario. Precios de la tienda en vivo, consultados hoy.</p></div>
+  <div class="sechead" style="--c:#9A6A12"><span class="stag"><i>N</i>Actualización del 17 de diciembre · Plan de esta semana</span><h2>Esta noche sale la pauta<br>de las figuras de Navidad</h2><p class="lead"><b>Lo que decidió el comité:</b> la pauta sale <b>esta noche, jueves 17</b>, apenas Esperanza dé el OK; <b>$150.000 por 7 días</b> (unos $21.400 al día); perros contra elefantes se decide el <b>domingo 20 en la noche</b>; Papá Noel entra en Navidad; las libretas llegan el 23 y <b>ya hay 3 encargadas</b>. Las 24 libretas llegan el 23 a las 3 p. m.: ya no pueden ser lo que se pauta. Se mantiene la idea de Diego (precio visible, combos, pauta y remarketing a los 101), pero se muestran figuras pintadas a mano y <b>a pedido</b>: “la pinto para ti”. Las piezas de la pauta las escogió David y no dependen de inventario. Precios de la tienda en vivo, consultados hoy.</p></div>
   <div class="wk">
    <div class="card wkA">
     <span class="wkt">Campaña A · la principal</span>
-    <h3>Navidad: un regalo pintado a pedido por la artista, con entrega antes de Navidad</h3>
+    <h3>Navidad: un regalo pintado a pedido por la artista, con entrega antes de Navidad. Árbol, Media Luna y Papá Noel</h3>
     <div class="figs2">${FIG.filter(x => x.g === 'A').map(figCard).join('')}</div>
     <ul class="ticks tight">
      <li><b>Video primero:</b> el anuncio principal es un video de Esperanza pintando; estas imágenes van como variantes de apoyo.</li>
@@ -317,7 +317,7 @@ const s0 = `
     <span class="wkt">Prueba B · perros contra elefantes</span>
     <h3>Dos conjuntos parejos: mismo presupuesto, mismo público, y en cada uno un video de Esperanza pintando con las imágenes de apoyo</h3>
     <div class="figs4">${FIG.filter(x => x.g !== 'A').map(figCard).join('')}</div>
-    <div class="rule72"><b>Regla de decisión a las 72 horas</b> (sale el viernes 18 a las 10 a. m., se decide el lunes 21 a las 10 a. m.): gana el conjunto con <b>menor costo por conversación de WhatsApp</b>. Si la diferencia es menor al 15 %, gana el que tenga más conversaciones. El otro se apaga y el ganador se lleva todo el presupuesto de la prueba hasta el 24.</div>
+    <div class="rule72"><b>Regla de decisión a las 72 horas</b> (sale esta noche, jueves 17, y se decide el domingo 20 en la noche): gana el conjunto con <b>menor costo por conversación de WhatsApp</b>. Si la diferencia es menor al 15 %, gana el que tenga más conversaciones. El otro se apaga y el ganador se lleva todo el presupuesto de la prueba hasta el 24.</div>
     <p class="small">Los elefantes cuestan unos $40.000 menos que los perros: la prueba mide qué animal, a su precio, hace escribir más barato. Esperanza anota además cuántas conversaciones terminan en venta. Perros y elefantes comparten el cupo de Navidad: si se pasa, la entrega es en enero.</p>
    </div>
   </div>
@@ -325,14 +325,15 @@ const s0 = `
    <div class="card">
     <h3>Pauta en Meta · propuesta, decide Esperanza</h3>
     <p><b>Video primero:</b> en cada conjunto (Navidad, perros, elefantes) el anuncio principal es un video de Esperanza pintando, en 4:5 y 9:16; las imágenes estáticas van como variantes y Meta reparte entre ellas. La prueba se mide por conjunto, no por anuncio.</p>
-    <p>Objetivo: conversaciones de WhatsApp. Público frío: mujeres de 45 a 64 años en Bogotá, Chía y Cajicá, arte y decoración (el mismo para A y para B). Remarketing: quienes escribieron, visitaron la tienda o interactuaron en 365 días. Todos con la zona cerrada a Colombia (abajo). Y un mensaje personal a cada uno de los 101, gratis.</p>
+    <p>Objetivo: conversaciones de WhatsApp. Público frío: mujeres de 45 a 64 años en Bogotá, Chía y Cajicá, arte y decoración (el mismo para A y para B). Remarketing: quienes escribieron, visitaron la tienda o interactuaron en 365 días. Todos con la zona cerrada a Colombia (abajo): ya llegó una consulta desde Ecuador. Y un mensaje personal a cada uno de los 101, gratis.</p>
     <table class="mini"><tbody>
-     <tr><td>Campaña A, Navidad, al día</td><td>$12.000</td></tr>
-     <tr><td>Prueba B, al día: $5.000 por conjunto; desde el 21, todo al ganador</td><td>$10.000</td></tr>
-     <tr><td>Remarketing, Árbol y Media Luna, al día</td><td>$3.000</td></tr>
-     <tr class="tot"><td>Total, 18 al 24 de diciembre ($25.000 al día)</td><td>$175.000</td></tr>
+     <tr><td>Campaña A, Navidad con Papá Noel, al día (17 al 22)</td><td>$10.000</td></tr>
+     <tr><td>Prueba B, al día: $4.000 por conjunto; desde el domingo 20 en la noche, todo al ganador</td><td>$8.000</td></tr>
+     <tr><td>Remarketing (N1, N4, N6 y N7), al día</td><td>$3.400</td></tr>
+     <tr><td>Miércoles 23: solo el ganador, con “entrega en enero”</td><td>$21.400</td></tr>
+     <tr class="tot"><td>Total, jueves 17 a miércoles 23 (unos $21.400 al día)</td><td>$149.800</td></tr>
     </tbody></table>
-    <p class="small">Con el tope de $150.000 ya hablado: $21.000 al día ($147.000). Las ventas de la página web no se cuentan como retorno de la pauta.</p>
+    <p class="small">Navidad se apaga la noche del martes 22, porque los anuncios dicen “pedidos hasta el martes 22”. Si Esperanza no quiere el día 23, se cierra todo el 22 y sobran unos $21.400. Con $4.000 por lado, la prueba del domingo es una señal, no una certeza. Hay que revisar el límite de gasto de la cuenta ($407.000). Las ventas de la página web no se cuentan como retorno de la pauta.</p>
    </div>
    <div class="card">
     <h3>Preguntas para hoy</h3>
@@ -347,9 +348,10 @@ const s0 = `
   <div class="card seg">
    <span class="wkt">Decisión del comité, 3:55 p. m.</span>
    <h3>Segmentación: solo Colombia, para que no entren personas de afuera</h3>
+   <p>Ya llegó una consulta desde Ecuador, y la entrega en mano es solo en Cajicá, Chía y Bogotá.</p>
    <ul class="ticks tight">
     <li><b>Ubicación:</b> solo la zona de entrega, Cajicá y Chía con un pin y radio, y Bogotá con un pin y radio que cubra la ciudad. Se revisa el mapa antes de publicar: nada se sale de la Sabana. Vale para Navidad, perros, elefantes y remarketing.</li>
-    <li><b>“Personas que viven en esta ubicación”:</b> Meta la quitó en 2023; hoy solo existe “viven o estuvieron recientemente”. Si el viernes aparece, se escoge. Si no, el cierre lo hacen la zona pequeña, el idioma y el +57.</li>
+    <li><b>“Personas que viven en esta ubicación”:</b> Meta la quitó en 2023; hoy solo existe “viven o estuvieron recientemente”. Si esta noche aparece, se escoge. Si no, el cierre lo hacen la zona pequeña, el idioma y el +57.</li>
     <li><b>Perros contra elefantes:</b> el mismo público en los dos conjuntos. Se arma uno, se duplica y solo cambian los anuncios.</li>
     <li><b>Idioma español y Advantage+ sin salir de Colombia:</b> en Advantage+ audience, la ubicación y el idioma van en “Controles del público”, que son límites fijos; edad máxima, sexo e intereses son solo sugerencias. Así Meta amplía solo dentro de la zona. Si aparece “Llegar a más personas con probabilidad de responder”, se deja apagado.</li>
     <li class="flagli"><b>En el chat:</b> antes de cotizar o cobrar, revisar que el número empiece por +57. Si no, se responde con amabilidad que la entrega es solo en Cajicá, Chía y Bogotá. Lo mismo si se usa formulario.</li>
@@ -401,7 +403,7 @@ const s2c = `
   <div class="sechead" style="--c:#C42670"><span class="stag"><i>2</i>Campaña 1 · Disponibilidad</span><h2>Lo que de verdad hay,<br>y cuándo llega</h2><p class="lead">La semana de decisión de regalos ya no alcanza para envíos nacionales. Sí alcanza para entregar en mano en la Sabana.</p></div>
   <div class="stock">
    <div><b>24</b><span>libretas encargadas</span><small>4 diseños, 6 de cada uno</small></div>
-   <div><b>22</b><span>disponibles</span><small>Esperanza ya vendió 2</small></div>
+   <div><b>21</b><span>disponibles</span><small>ya hay 3 encargadas</small></div>
    <div class="hot"><b>23 dic</b><span>llegan a las 3 p. m.</span><small>miércoles</small></div>
   </div>
   <div class="delivery">
@@ -416,7 +418,7 @@ const cal1 = [
   ['Jue 17', 'Hoy', 'Comité: se aprueban oferta, precios de combo, textos y presupuesto. Se decide quién responde los chats y en qué horario.', 'Esperanza, Diego, David'],
   ['Vie 18', 'Tienda y respuestas', 'Tienda lista: 4 productos “Combo” con su precio y nota de entrega en las libretas. Respuestas rápidas de WhatsApp Business con precio, foto y enlace de pago. Sale el Nº 13 de la parrilla (7 p. m.).', 'We Rock (Desarrollo) y Esperanza'],
   ['Vie 18 y sáb 19', 'Mensajes a los 101', 'Mensaje personal con su nombre, en tandas de 30. Primero quienes dijeron “no era el momento” y quienes preguntaron precio.', 'Esperanza envía, We Rock deja los textos'],
-  ['Sáb 19', 'Pauta encendida', 'Siete días, hasta el 25 de diciembre. Objetivo: mensajes de WhatsApp.', 'We Rock, con el OK de Esperanza'],
+  ['Jue 17', 'Pauta encendida esta noche', 'Siete días, hasta el miércoles 23, $150.000. Objetivo: mensajes de WhatsApp. La prueba perros contra elefantes se decide el domingo 20 en la noche.', 'We Rock, con el OK de Esperanza'],
   ['Lun 21', 'Parrilla', 'Sale el Nº 14 (la carta). Las historias siguen todos los días.', 'We Rock'],
   ['Mar 22', 'Un solo recordatorio', 'A quienes no respondieron. Uno solo, sin insistir.', 'Esperanza'],
   ['Mié 23', 'Llegan las libretas', 'A las 3 p. m. Foto real de las 4 libretas y de cada combo ese mismo día. Primeras entregas en mano.', 'Esperanza (foto y entrega), We Rock (diseño)'],
@@ -440,7 +442,7 @@ const s2e = `
   <div class="sechead" style="--c:#C42670"><span class="stag"><i>2</i>Campaña 1 · Pauta y atención</span><h2>$150.000 por 7 días,<br>y una respuesta que vende</h2></div>
   <div class="grid2">
    <div class="card">
-    <h3>Pauta sugerida · 19 al 25 de diciembre</h3>
+    <h3>Pauta sugerida antes del comité · la división aprobada está en «Plan de esta semana»</h3>
     <div class="split"><div><b>$100.000</b><span>Remarketing</span><small>Quienes visitaron la tienda, quienes interactuaron en Instagram o Facebook en 365 días y quienes escribieron por WhatsApp</small></div><div><b>$50.000</b><span>Público frío, pequeño</span><small>Mujeres de 45 a 64 años en Bogotá, Chía y Cajicá, con intereses de arte y decoración. Facebook primero</small></div></div>
     <p>Unos $21.400 al día en total. Objetivo: mensajes de WhatsApp.</p>
     <p class="flag x">Hay que subir el límite de gasto de la cuenta de anuncios (hoy $407.000). Falta decidir quién lo sube. La plata de la pauta es de Esperanza y no está incluida en el fee de We Rock.</p>
@@ -674,7 +676,7 @@ const steps = [
   ['Esta semana', 'Pegar la dirección de eventos en el panel de Wompi. Sin esto la tienda no avisa los pagos.', 'Esperanza'],
   ['Vie 18 de diciembre', 'Tienda lista (4 combos, notas de entrega) y respuestas rápidas con precio, foto y enlace de pago.', 'We Rock (Desarrollo), Esperanza las activa'],
   ['Vie 18 y sáb 19', 'Mensajes personales a los 101 contactos, en 4 tandas.', 'Esperanza envía, We Rock deja los textos'],
-  ['Sáb 19 de diciembre', 'Pauta encendida por 7 días ($150.000, si se aprueba) y límite de gasto subido.', 'We Rock, con OK de Esperanza'],
+  ['Jue 17 de diciembre, en la noche', 'Pauta encendida por 7 días ($150.000, aprobado en el comité) con el OK de Esperanza. La prueba se decide el domingo 20 en la noche.', 'We Rock, con OK de Esperanza'],
   ['Mar 22 de diciembre', 'Un solo recordatorio a quienes no respondieron.', 'Esperanza'],
   ['Mié 23 de diciembre', 'Llegan las libretas a las 3 p. m. Fotos reales, entregas en mano y decisión de la segunda tanda.', 'Esperanza (foto, entrega, tanda), We Rock (diseño)'],
   ['Jue 31 de diciembre', 'Cierre y conteo: ventas, combos, origen de cada venta. Informe corto.', 'We Rock'],
