@@ -310,7 +310,7 @@ const s0 = `
      <li><b>Entrega en mano el 23 y 24</b> en Cajicá, Chía y Bogotá. Fuera de la Sabana no se promete nada antes de Navidad.</li>
      <li><b>A pedido, con cupo de Navidad:</b> las que Esperanza alcance a pintar antes del 24. Cuando se llena el cupo, la entrega pasa a enero y se dice en el chat antes de cobrar. En los anuncios: “Pinto a pedido · entrega el 23 y 24 · cupos limitados”.</li>
      <li><b>La libreta, solo como combo:</b> Árbol más libreta Árbol, $155.000 (por separado $172.500). La libreta llega el 23 por la tarde; si no alcanza, pasa a enero.</li>
-     <li class="flagli">Fecha límite de pedido: sale de los días que tarda cada figura y del cupo (preguntas de hoy).</li>
+     <li class="flagli">Los anuncios rehechos dicen “pedidos hasta el martes 22”. Si las preguntas de hoy dan otra fecha, se cambia y se regeneran.</li>
     </ul>
    </div>
    <div class="card wkB">
@@ -355,7 +355,7 @@ const s0 = `
     <li class="flagli"><b>En el chat:</b> antes de cotizar o cobrar, revisar que el número empiece por +57. Si no, se responde con amabilidad que la entrega es solo en Cajicá, Chía y Bogotá. Lo mismo si se usa formulario.</li>
    </ul>
   </div>
-  <p class="note-line">Anuncios listos para revisar: 9 conceptos en 4:5, 1:1 y 9:16 (27 piezas), en anuncios-libreta-dic-2026/ronda-2-navidad-perros-elefantes. Estrategia completa en ESTRATEGIA-SEMANA-NAVIDAD.md.</p>
+  <p class="note-line">Anuncios listos para revisar: 11 conceptos en 4:5, 1:1 y 9:16 (33 piezas, Navidad rehecha con Papá Noel y el trío), en anuncios-libreta-dic-2026/ronda-2-navidad-perros-elefantes. Estrategia completa en ESTRATEGIA-SEMANA-NAVIDAD.md.</p>
  </div>
 </section>`;
 

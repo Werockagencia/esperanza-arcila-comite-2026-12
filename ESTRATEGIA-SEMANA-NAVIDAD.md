@@ -6,13 +6,15 @@ Borrador de We Rock para el comité del jueves 17 a las 3:30 p. m. Nada se publi
 Las 24 libretas (6 por diseño) llegan el 23 de diciembre a las 3 p. m. y Esperanza ya vendió 2. Una libreta que llega la tarde del 23 no puede ser lo que se pauta esta semana. Se mantiene la lógica de Diego (campaña comercial agresiva, precio visible, combos, retomar la pauta y remarketing a los 101), pero lo que se muestra son **figuras pintadas a mano y a pedido**: Esperanza pinta cada pieza para quien la compra. Las piezas de la pauta las escogió David (Árbol, Media Luna, perros y elefantes) y no dependen de inventario.
 
 ## Campaña A · Navidad (la principal)
-- **Producto:** Árbol de Navidad pintado a mano en madera, **$127.500** (17,5 × 12 cm). Media Luna Navideña pintada a mano en madera, **$127.500** (16 × 14,5 cm).
+- **Producto:** Árbol de Navidad pintado a mano en madera, **$127.500** (17,5 × 12 cm). Media Luna Navideña pintada a mano en madera, **$127.500** (16 × 14,5 cm). Papá Noel (en la tienda, Santa Claus) pintado a mano en madera, **$150.000** (15,5 × 9 cm), sumado tras el comité.
 - **Modelo:** venta a pedido, "la pinto para ti". Cada figura se pinta cuando alguien la pide, con un cupo de Navidad: las que Esperanza alcanza a pintar antes del 24.
 - **Mensaje:** un regalo hecho a mano por la artista, pintado a pedido y entregado antes de Navidad mientras haya cupo. En los anuncios: "Pinto a pedido · entrega el 23 y 24 · cupos limitados".
 - **Entrega:** en mano el 23 y el 24 de diciembre en Cajicá, Chía y Bogotá. Fuera de la Sabana no se promete nada antes de Navidad: se ofrece como regalo de Año Nuevo, con envío en enero.
-- **Fecha límite de pedido:** sale de cuántos días tarda Esperanza en pintar cada figura y de cuántas alcanza a pintar antes del 24 (preguntas del comité). `LOGISTICA.md` no trae una. Hasta que se confirme, los anuncios dicen "cupos limitados" y no ponen fecha límite.
+- **Fecha límite de pedido:** sale de cuántos días tarda Esperanza en pintar cada figura y de cuántas alcanza a pintar antes del 24 (preguntas del comité). `LOGISTICA.md` no trae una. Los anuncios de Navidad rehechos tras el comité dicen "pedidos hasta el martes 22" (indicación de Dirección del 17 dic, 4 p. m.); si el comité fija otra fecha, se cambia en `datos.js` y se regeneran.
 - **Cupo:** cuando se llena el cupo de Navidad, el anuncio sigue y la entrega de los pedidos nuevos pasa a enero; en el chat se dice antes de cobrar.
 - **Libreta, solo como complemento:** combo Navidad, libreta Árbol más Árbol en madera, **$155.000** (por separado $172.500). En los anuncios y en el chat se dice claro: "la libreta llega el 23 por la tarde". Si la entrega no alcanza, la libreta pasa a enero y el Árbol se vende solo.
+
+- **Anuncios de Navidad rehechos (17 dic, 4 p. m., pedido de David):** siete conceptos, uno por gancho de regalo (el regalo que nadie más va a tener; pintado para ti, no en una fábrica; regala algo que dure; para mamá, que ya lo tiene todo; quedan pocos cupos para el 24; Papá Noel pintado a mano; la Navidad completa). Pieza recortada grande, sello de pedidos y cinta de entrega. El trío muestra el precio de cada pieza, sin precio de trío. "Quedan pocos cupos" solo se enciende cuando el cupo de verdad esté por llenarse.
 
 ## Prueba B · perros contra elefantes
 - **Perros:** Perro Sentado **$190.000** (15,5 × 16 cm) y Galgo Decorativo **$190.000** (16 × 20 cm).
