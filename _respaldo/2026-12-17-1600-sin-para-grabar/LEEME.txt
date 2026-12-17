@@ -1,0 +1,4 @@
+Respaldo del 17 dic 2026, 4:00 p. m.
+David (3:58 p. m.): «Quita lo de grabar la voz de ella, no lo va a hacer».
+Se quitó de piezas/index.html la sección «Para grabar» (guiones e instrucciones) y su enlace del menú.
+Para deshacer: copiar piezas-index-con-para-grabar.html sobre piezas/index.html (ojo: no trae lo agregado después).
