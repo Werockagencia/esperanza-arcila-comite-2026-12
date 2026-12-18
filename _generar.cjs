@@ -84,7 +84,7 @@ const m1 = [
   f45(INK,
     top('4/4').replace('class="mtop"', 'class="mtop dk"') +
     T('mh lt', 'Solo 22.<br>Hasta agotar<br>existencias.', { left: 72, top: 170, width: 936, 'font-size': 104, 'line-height': .98 }) +
-    T('mcard', `<b>Entrega en mano</b>23 y 24 de diciembre en Cajicá, Chía y Bogotá.<br><br><b>Resto del país</b>Te llega la primera semana de enero, justo para estrenar el año.`, { left: 72, top: 560, width: 936, padding: 44, 'font-size': 34, 'line-height': 1.4 }) +
+    T('mcard', `<b>Entrega a domicilio</b>23 y 24 de diciembre en Cajicá, Chía y Bogotá.<br><br><b>Resto del país</b>Te llega la primera semana de enero, justo para estrenar el año.`, { left: 72, top: 560, width: 936, padding: 44, 'font-size': 34, 'line-height': 1.4 }) +
     T('mpill', `${WA} Escríbenos por WhatsApp`, { left: 72, top: 1010, 'font-size': 36 }) +
     T('mtxt lt', 'Los dos enlaces están en el perfil.<br>esperanzaarcila.com', { left: 72, top: 1130, width: 936, 'font-size': 28, 'line-height': 1.4 }),
     'Lámina 4: solo 22, fechas de entrega y cómo pedir'),
@@ -142,7 +142,7 @@ const m3 = [
     lam('pieza-sirena', 72, 170, 440, 'Sirena pintada a mano', '#d6d2cc') +
     T('mcap', '<b>Sirena</b>', { left: 72, top: 780, width: 440, 'font-size': 38 }) +
     T('mchip', money(170000), { left: 72, top: 850, 'font-size': 40 }) +
-    T('mcard dk', `<b>Entrega en mano</b>23 y 24 de diciembre en Cajicá, Chía y Bogotá.<br><br><b>Otras ciudades</b>Llega en enero: regalo de Año Nuevo.`, { left: 556, top: 170, width: 452, padding: 36, 'font-size': 30, 'line-height': 1.4 }) +
+    T('mcard dk', `<b>Entrega a domicilio</b>23 y 24 de diciembre en Cajicá, Chía y Bogotá.<br><br><b>Otras ciudades</b>Llega en enero: regalo de Año Nuevo.`, { left: 556, top: 170, width: 452, padding: 36, 'font-size': 30, 'line-height': 1.4 }) +
     T('mtxt', 'Escríbeme por WhatsApp y te cuento cuáles tengo listas.', { left: 556, top: 800, width: 452, 'font-size': 30, 'line-height': 1.4 }) +
     band(C.wine, 'Pedidos para el 23 y 24', 'por WhatsApp', 'Enlace en el perfil', 'esperanzaarcila.com', false),
     'Lámina 5: Sirena y las fechas de entrega'),
@@ -159,12 +159,12 @@ const m4 = [
     sticker('Ver las libretas', 1530),
     'Historia 1: Solo 22 libretas, $45.000, con sticker de enlace'),
   f916(C.wine,
-    T('mnote c lt', 'Entrega en mano', { left: 40, top: 262, width: 1000, 'font-size': 52 }) +
+    T('mnote c lt', 'Entrega a domicilio', { left: 40, top: 262, width: 1000, 'font-size': 52 }) +
     T('mh c lt', 'El 23 y el 24,<br>en Cajicá,<br>Chía y Bogotá.', { left: 40, top: 330, width: 1000, 'font-size': 100, 'line-height': 1 }) +
     lam('pieza-santa', 290, 760, 500, 'Santa Claus pintado a mano', '#d6d2cc') +
     T('mh c lt', 'Santa Claus <span style="font-family:Manrope;font-size:.78em;font-weight:800;color:#FFD36B">$150.000</span>', { left: 40, top: 1440, width: 1000, 'font-size': 76, 'line-height': 1 }) +
     sticker('Ver las piezas', 1560),
-    'Historia 2: entrega en mano el 23 y 24, con Santa Claus y sticker de enlace'),
+    'Historia 2: entrega a domicilio el 23 y 24, con Santa Claus y sticker de enlace'),
 ];
 
 /* --- M5 Anuncio 4:5 con video de 15 segundos --- */
@@ -185,7 +185,7 @@ const sb = [
   ['8 a 12 s', 'El precio solo, grande: $45.000.',
     frame(T('mh lt c', '$45.000', { left: 40, top: 470, width: 1000, 'font-size': 230, 'line-height': 1 }) + T('mtxt lt c', 'cada una', { left: 40, top: 740, width: 1000, 'font-size': 52 }), C.purple, 'Cuadro 3')],
   ['12 a 15 s', 'Cierre: Solo 22. Escríbenos por WhatsApp.',
-    frame(T('mh lt', 'Solo 22.', { left: 72, top: 330, width: 936, 'font-size': 150, 'line-height': 1 }) + T('mpill', `${WA} Escríbenos por WhatsApp`, { left: 72, top: 620, 'font-size': 38 }) + T('mtxt lt', 'Entrega en mano el 23 y 24 en Cajicá, Chía y Bogotá.', { left: 72, top: 820, width: 900, 'font-size': 36, 'line-height': 1.4 }), INK, 'Cuadro 4')],
+    frame(T('mh lt', 'Solo 22.', { left: 72, top: 330, width: 936, 'font-size': 150, 'line-height': 1 }) + T('mpill', `${WA} Escríbenos por WhatsApp`, { left: 72, top: 620, 'font-size': 38 }) + T('mtxt lt', 'Entrega a domicilio el 23 y 24 en Cajicá, Chía y Bogotá.', { left: 72, top: 820, width: 900, 'font-size': 36, 'line-height': 1.4 }), INK, 'Cuadro 4')],
 ];
 
 /* =====================  CAPTIONS (Copy, voz de Esperanza)  ===================== */
@@ -194,7 +194,7 @@ const CAP = {
 
 Cada una trae 80 hojas, mide 19 × 14 cm y tiene la portada plastificada para que dure. Cuestan $45.000.
 
-Solo tengo 22. Las recibo el 23 de diciembre y las entrego en mano ese día y el 24 en Cajicá, Chía y Bogotá. Si vives en otra ciudad, te llegan la primera semana de enero, justo para estrenar el año.
+Solo tengo 22. Las recibo el 23 de diciembre y las entrego a domicilio ese día y el 24 en Cajicá, Chía y Bogotá. Si vives en otra ciudad, te llegan la primera semana de enero, justo para estrenar el año.
 
 Escríbeme por WhatsApp o entra a la tienda (los dos enlaces están en mi perfil) y te aparto la tuya.
 
@@ -223,7 +223,7 @@ Colibrí $150.000
 León $150.000
 Sirena $170.000
 
-Si estás en Cajicá, Chía o Bogotá, te las entrego en mano el 23 o el 24 de diciembre. Si estás en otra ciudad, te llegan en enero y sirven como regalo de Año Nuevo.
+Si estás en Cajicá, Chía o Bogotá, te las entrego a domicilio el 23 o el 24 de diciembre. Si estás en otra ciudad, te llegan en enero y sirven como regalo de Año Nuevo.
 
 Escríbeme por WhatsApp y te cuento cuáles tengo listas, o entra a la tienda (los dos enlaces están en mi perfil).
 
@@ -232,13 +232,13 @@ Escríbeme por WhatsApp y te cuento cuáles tengo listas, o entra a la tienda (l
 Pie de la historia: Llegan el 23 y te las aparto hoy.
 Sticker de enlace: “Ver las libretas” (lleva a la categoría Páginas de Ensueño de la tienda).`,
   h2: `Texto sobre la imagen: El 23 y el 24, en Cajicá, Chía y Bogotá. Santa Claus, $150.000.
-Pie de la historia: Entrego en mano. En otras ciudades llega en enero.
+Pie de la historia: Entrego a domicilio. En otras ciudades llega en enero.
 Sticker de enlace: “Ver las piezas” (lleva a la tienda).`,
-  ad: `Texto principal: Una libreta que no se parece a ninguna. Cuatro portadas con mis pinturas: Árbol de Navidad, Colibrí, Delfín y Dinosaurio. 80 hojas, $45.000. Solo quedan 22. Las entrego en mano el 23 y 24 de diciembre en Cajicá, Chía y Bogotá; en el resto del país llegan en enero.
+  ad: `Texto principal: Una libreta que no se parece a ninguna. Cuatro portadas con mis pinturas: Árbol de Navidad, Colibrí, Delfín y Dinosaurio. 80 hojas, $45.000. Solo quedan 22. Las entrego a domicilio el 23 y 24 de diciembre en Cajicá, Chía y Bogotá; en el resto del país llegan en enero.
 Titular: La libreta de $45.000
 Botón: Enviar mensaje por WhatsApp
 Públicos: remarketing (visitantes de la tienda, IG y FB en 365 días, quienes escribieron por WhatsApp) y frío pequeño (mujeres de 45 a 64 años en Bogotá, Chía y Cajicá, arte y decoración).`,
-  msg: `Hola, [nombre]. Soy Esperanza Arcila. El 23 de diciembre me llegan mis libretas, con mis pinturas en la portada. Cuestan $45.000 y tengo solo 22. Si prefieres una figura de madera pintada a mano, te muestro tres con su precio. Las entrego en mano el 23 y 24 en Cajicá, Chía y Bogotá; en otras ciudades llegan en enero. ¿Cuál te gusta más?`,
+  msg: `Hola, [nombre]. Soy Esperanza Arcila. El 23 de diciembre me llegan mis libretas, con mis pinturas en la portada. Cuestan $45.000 y tengo solo 22. Si prefieres una figura de madera pintada a mano, te muestro tres con su precio. Las entrego a domicilio el 23 y 24 en Cajicá, Chía y Bogotá; en otras ciudades llegan en enero. ¿Cuál te gusta más?`,
 };
 const esc = s => s.replace(/&/g, '&amp;').replace(/</g, '&lt;');
 const capBox = (id, title, text) => `<div class="capbox"><div class="caphead"><h4>${title}</h4><button class="copy" data-t="${id}" type="button">Copiar texto</button></div><pre id="${id}">${esc(text)}</pre></div>`;
@@ -299,16 +299,16 @@ const figCard = x => `<figure><div class="lam34"><img src="${F(x.f)}" alt="${x.n
 const s0 = `
 <section class="pan alt" id="s0" data-sec="s0">
  <div class="wrap">
-  <div class="sechead" style="--c:#9A6A12"><span class="stag"><i>N</i>Actualización del 17 de diciembre · Plan de esta semana</span><h2>Esta noche sale la pauta<br>de las figuras de Navidad</h2><p class="lead"><b>Lo que decidió el comité:</b> la pauta sale <b>esta noche, jueves 17</b>, apenas Esperanza dé el OK; <b>$150.000 por 7 días</b> (unos $21.400 al día); perros contra elefantes se decide el <b>domingo 20 en la noche</b>; Papá Noel entra en Navidad; las libretas llegan el 23 y <b>ya hay 3 encargadas</b>. Las 24 libretas llegan el 23 a las 3 p. m.: ya no pueden ser lo que se pauta. Se mantiene la idea de Diego (precio visible, combos, pauta y remarketing a los 101), pero se muestran figuras pintadas a mano y <b>a pedido</b>: “la pinto para ti”. Las piezas de la pauta las escogió David y no dependen de inventario. Precios de la tienda en vivo, consultados hoy.</p></div>
+  <div class="sechead" style="--c:#9A6A12"><span class="stag"><i>N</i>Actualización del 17 de diciembre · Plan de esta semana</span><h2>Esta noche sale la pauta<br>de las figuras de Navidad</h2><p class="lead"><b>Lo que decidió el comité:</b> la pauta sale <b>esta noche, jueves 17</b>, apenas Esperanza dé el OK; <b>$150.000 por 7 días</b> (unos $21.400 al día); perros contra elefantes se decide el <b>domingo 20 en la noche</b>; Papá Noel entra en Navidad; las libretas llegan el 23 y <b>ya hay 3 encargadas</b>. Las 24 libretas llegan el 23 a las 3 p. m.: ya no pueden ser lo que se pauta. Se mantiene la idea de Diego (precio visible, combos, pauta y remarketing a los 101), pero se muestran figuras pintadas a mano: “cada pieza la pinto yo a mano”. Las piezas de la pauta las escogió David y no dependen de inventario. Precios de la tienda en vivo, consultados hoy.</p></div>
   <div class="wk">
    <div class="card wkA">
     <span class="wkt">Campaña A · la principal</span>
-    <h3>Navidad: un regalo pintado a pedido por la artista, con entrega antes de Navidad. Árbol, Media Luna y Papá Noel</h3>
+    <h3>Navidad: un regalo pintado a mano por la artista, con entrega antes de Navidad. Árbol, Media Luna y Papá Noel</h3>
     <div class="figs2">${FIG.filter(x => x.g === 'A').map(figCard).join('')}</div>
     <ul class="ticks tight">
      <li><b>Video primero:</b> el anuncio principal es un video de Esperanza pintando; estas imágenes van como variantes de apoyo.</li>
-     <li><b>Entrega en mano el 23 y 24</b> en Cajicá, Chía y Bogotá. Fuera de la Sabana no se promete nada antes de Navidad.</li>
-     <li><b>A pedido, con cupo de Navidad:</b> las que Esperanza alcance a pintar antes del 24. Cuando se llena el cupo, la entrega pasa a enero y se dice en el chat antes de cobrar. En los anuncios: “Pinto a pedido · entrega el 23 y 24 · cupos limitados”.</li>
+     <li><b>Entrega a domicilio el 23 y 24</b> en Cajicá, Chía y Bogotá. Fuera de la Sabana no se promete nada antes de Navidad.</li>
+     <li><b>Cada pieza la pinta Esperanza a mano, con cupo de Navidad:</b> si hay más pedidos de los que alcanza a entregar el 24, la entrega pasa a enero y se dice en el chat antes de cobrar. En los anuncios: “Entrega a domicilio el 23 y 24” y “pedidos hasta el martes 22”.</li>
      <li><b>La libreta, solo como combo:</b> Árbol más libreta Árbol, $155.000 (por separado $172.500). La libreta llega el 23 por la tarde; si no alcanza, pasa a enero.</li>
      <li class="flagli">Los anuncios rehechos dicen “pedidos hasta el martes 22”. Si las preguntas de hoy dan otra fecha, se cambia y se regeneran.</li>
     </ul>
@@ -348,7 +348,7 @@ const s0 = `
   <div class="card seg">
    <span class="wkt">Decisión del comité, 3:55 p. m.</span>
    <h3>Segmentación: solo Colombia, para que no entren personas de afuera</h3>
-   <p>Ya llegó una consulta desde Ecuador, y la entrega en mano es solo en Cajicá, Chía y Bogotá.</p>
+   <p>Ya llegó una consulta desde Ecuador, y la entrega a domicilio es solo en Cajicá, Chía y Bogotá.</p>
    <ul class="ticks tight">
     <li><b>Ubicación:</b> solo la zona de entrega, Cajicá y Chía con un pin y radio, y Bogotá con un pin y radio que cubra la ciudad. Se revisa el mapa antes de publicar: nada se sale de la Sabana. Vale para Navidad, perros, elefantes y remarketing.</li>
     <li><b>“Personas que viven en esta ubicación”:</b> Meta la quitó en 2023; hoy solo existe “viven o estuvieron recientemente”. Si esta noche aparece, se escoge. Si no, el cierre lo hacen la zona pequeña, el idioma y el +57.</li>
@@ -400,14 +400,14 @@ const s2b = `
 const s2c = `
 <section class="pan alt" id="s2c" data-sec="s2">
  <div class="wrap">
-  <div class="sechead" style="--c:#C42670"><span class="stag"><i>2</i>Campaña 1 · Disponibilidad</span><h2>Lo que de verdad hay,<br>y cuándo llega</h2><p class="lead">La semana de decisión de regalos ya no alcanza para envíos nacionales. Sí alcanza para entregar en mano en la Sabana.</p></div>
+  <div class="sechead" style="--c:#C42670"><span class="stag"><i>2</i>Campaña 1 · Disponibilidad</span><h2>Lo que de verdad hay,<br>y cuándo llega</h2><p class="lead">La semana de decisión de regalos ya no alcanza para envíos nacionales. Sí alcanza para entregar a domicilio en la Sabana.</p></div>
   <div class="stock">
    <div><b>24</b><span>libretas encargadas</span><small>4 diseños, 6 de cada uno</small></div>
    <div><b>21</b><span>disponibles</span><small>ya hay 3 encargadas</small></div>
    <div class="hot"><b>23 dic</b><span>llegan a las 3 p. m.</span><small>miércoles</small></div>
   </div>
   <div class="delivery">
-   <div class="dl" style="--c:#0E8C7D"><h3>Entrega en mano</h3><p><b>23 y 24 de diciembre</b><br>Cajicá, Chía y Bogotá</p></div>
+   <div class="dl" style="--c:#0E8C7D"><h3>Entrega a domicilio</h3><p><b>23 y 24 de diciembre</b><br>Cajicá, Chía y Bogotá</p></div>
    <div class="dl" style="--c:#C24A0A"><h3>Resto del país</h3><p>Salen el 26 y el 28 de diciembre.<br><b>Llegan la primera semana de enero.</b></p></div>
   </div>
   <p class="honest"><b>Regla de honestidad:</b> desde el primer mensaje se dice la fecha real. Fuera de la Sabana, nunca se promete antes del 24: se vende como regalo de Año Nuevo y agenda 2027.</p>
@@ -421,8 +421,8 @@ const cal1 = [
   ['Jue 17', 'Pauta encendida esta noche', 'Siete días, hasta el miércoles 23, $150.000. Objetivo: mensajes de WhatsApp. La prueba perros contra elefantes se decide el domingo 20 en la noche.', 'We Rock, con el OK de Esperanza'],
   ['Lun 21', 'Parrilla', 'Sale el Nº 14 (la carta). Las historias siguen todos los días.', 'We Rock'],
   ['Mar 22', 'Un solo recordatorio', 'A quienes no respondieron. Uno solo, sin insistir.', 'Esperanza'],
-  ['Mié 23', 'Llegan las libretas', 'A las 3 p. m. Foto real de las 4 libretas y de cada combo ese mismo día. Primeras entregas en mano.', 'Esperanza (foto y entrega), We Rock (diseño)'],
-  ['Jue 24', 'Última entrega', 'Entregas en mano en Cajicá, Chía y Bogotá. El 25 sale el Nº 15, Feliz Navidad, sin venta.', 'Esperanza'],
+  ['Mié 23', 'Llegan las libretas', 'A las 3 p. m. Foto real de las 4 libretas y de cada combo ese mismo día. Primeras entregas a domicilio.', 'Esperanza (foto y entrega), We Rock (diseño)'],
+  ['Jue 24', 'Última entrega', 'Entregas a domicilio en Cajicá, Chía y Bogotá. El 25 sale el Nº 15, Feliz Navidad, sin venta.', 'Esperanza'],
   ['26 al 31', 'Segunda ola', 'Mensaje de Año Nuevo y “últimas unidades”. Envíos nacionales salen el 26 y el 28.', 'Esperanza y We Rock'],
   ['Jue 31', 'Cierre y conteo', 'Cuántas libretas se vendieron, cuántas en combo, de dónde llegó cada venta.', 'We Rock'],
 ];
@@ -483,7 +483,7 @@ const s3b = `
    <div class="card">
     <h3>Lo que se dice</h3>
     <ul class="ticks tight">
-     <li><b>En Cajicá, Chía y Bogotá:</b> entrega en mano el 23 y el 24 de diciembre.</li>
+     <li><b>En Cajicá, Chía y Bogotá:</b> entrega a domicilio el 23 y el 24 de diciembre.</li>
      <li><b>En el resto del país:</b> los envíos llegan en enero. Se ofrecen como regalo de Año Nuevo.</li>
      <li>La figura se pinta a mano: si no está lista, se dice la fecha exacta antes de que la persona pague.</li>
      <li>Nunca se promete llegada antes de Navidad fuera de la Sabana. Los anuncios de Navidad solo se muestran en Cajicá, Chía y Bogotá; desde el 25 el mensaje pasa a Año Nuevo.</li>
@@ -505,9 +505,9 @@ const cal2 = [
   ['Sáb 19', 'Sale la pauta: remarketing con el carrusel de las piezas. Tandas 3 y 4 de mensajes (30 y 11). Historia.'],
   ['Dom 20', 'Historia con una pieza y su precio.'],
   ['Lun 21', 'Historia. Sale el Nº 14 de la parrilla.'],
-  ['Mar 22', 'Un solo recordatorio. Último día para pedir con entrega en mano (por confirmar).'],
+  ['Mar 22', 'Un solo recordatorio. Último día para pedir con entrega a domicilio (por confirmar).'],
   ['Mié 23', 'Fotos reales con las libretas. Primeras entregas. Historia: “hoy llegaron”.'],
-  ['Jue 24', 'Última entrega en mano. Historia de Nochebuena sin precio, con el WhatsApp.'],
+  ['Jue 24', 'Última entrega a domicilio. Historia de Nochebuena sin precio, con el WhatsApp.'],
   ['25 al 31', 'El mensaje pasa a “regalo de Año Nuevo, llega en enero”. Sin historias diarias: dos o tres por semana.'],
 ];
 const s3c = `
@@ -678,7 +678,7 @@ const steps = [
   ['Vie 18 y sáb 19', 'Mensajes personales a los 101 contactos, en 4 tandas.', 'Esperanza envía, We Rock deja los textos'],
   ['Jue 17 de diciembre, en la noche', 'Pauta encendida por 7 días ($150.000, aprobado en el comité) con el OK de Esperanza. La prueba se decide el domingo 20 en la noche.', 'We Rock, con OK de Esperanza'],
   ['Mar 22 de diciembre', 'Un solo recordatorio a quienes no respondieron.', 'Esperanza'],
-  ['Mié 23 de diciembre', 'Llegan las libretas a las 3 p. m. Fotos reales, entregas en mano y decisión de la segunda tanda.', 'Esperanza (foto, entrega, tanda), We Rock (diseño)'],
+  ['Mié 23 de diciembre', 'Llegan las libretas a las 3 p. m. Fotos reales, entregas a domicilio y decisión de la segunda tanda.', 'Esperanza (foto, entrega, tanda), We Rock (diseño)'],
   ['Jue 31 de diciembre', 'Cierre y conteo: ventas, combos, origen de cada venta. Informe corto.', 'We Rock'],
 ];
 const s7 = `
