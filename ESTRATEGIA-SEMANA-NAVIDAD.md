@@ -16,9 +16,9 @@ Las 24 libretas (6 por diseño) llegan el 23 de diciembre a las 3 p. m. y ya hay
 ## Campaña A · Navidad (la principal)
 - **Producto:** Árbol de Navidad pintado a mano en madera, **$127.500** (17,5 × 12 cm). Media Luna Navideña pintada a mano en madera, **$127.500** (16 × 14,5 cm). Papá Noel (en la tienda, Santa Claus) pintado a mano en madera, **$150.000** (15,5 × 9 cm), sumado tras el comité.
 - **Modelo:** "cada pieza la pinto yo a mano" (corrección de Esperanza, 17 dic, 9:32 p. m.: "Cada pieza es pintada por mí a mano. No a pedido"). Hay un cupo de Navidad: las que Esperanza alcanza a entregar antes del 24.
-- **Mensaje:** un regalo pintado a mano por la artista y entregado antes de Navidad mientras haya cupo. En los anuncios: "Entrega a domicilio el 23 y 24" y "pedidos hasta el martes 22"; en perros y elefantes, "Pintado a mano · entrega el 23 y 24 · cupos limitados".
-- **Entrega:** a domicilio el 23 y el 24 de diciembre en Cajicá, Chía y Bogotá. Fuera de la Sabana no se promete nada antes de Navidad: se ofrece como regalo de Año Nuevo, con envío en enero.
-- **Fecha límite de pedido:** sale de cuántos días tarda Esperanza en pintar cada figura y de cuántas alcanza a pintar antes del 24 (preguntas del comité). `LOGISTICA.md` no trae una. Los anuncios de Navidad rehechos tras el comité dicen "pedidos hasta el martes 22" (indicación de Dirección del 17 dic, 4 p. m.); si el comité fija otra fecha, se cambia en `datos.js` y se regeneran.
+- **Mensaje:** un regalo pintado a mano por la artista y entregado antes de Navidad mientras haya cupo. En los anuncios: "Entrega a domicilio el 23 y 24" y "pedidos hasta el martes 22 a las 6 p. m."; en perros y elefantes, "Pintado a mano · entrega el 23 y 24 · cupos limitados".
+- **Entrega:** a domicilio el 23 y el 24 de diciembre en Cajicá, Chía y Bogotá. **El domicilio se cobra aparte** (confirmado por Esperanza, 9:41 p. m.). Fuera de la Sabana no se promete nada antes de Navidad: se ofrece como regalo de Año Nuevo, con envío en enero.
+- **Fecha límite de pedido: martes 22 a las 6 p. m.**, confirmada por Esperanza (17 dic, 9:41 p. m.). Los anuncios de Navidad la dicen en el sello y en los textos.
 - **Cupo:** cuando se llena el cupo de Navidad, el anuncio sigue y la entrega de los pedidos nuevos pasa a enero; en el chat se dice antes de cobrar.
 - **Libreta, solo como complemento:** combo Navidad, libreta Árbol más Árbol en madera, **$155.000** (por separado $172.500). En los anuncios y en el chat se dice claro: "la libreta llega el 23 por la tarde". Si la entrega no alcanza, la libreta pasa a enero y el Árbol se vende solo.
 
@@ -58,7 +58,7 @@ Las 24 libretas (6 por diseño) llegan el 23 de diciembre a las 3 p. m. y ya hay
 | Miércoles 23: solo el ganador de la prueba, con la línea "entrega en enero" | $21.400 | $21.400 |
 | **Total** | **unos $21.400** | **$149.800** |
 
-- **Por qué Navidad se apaga la noche del martes 22:** los anuncios dicen "pedidos hasta el martes 22". Seguir pautándolos el 23 sería prometer algo que no se puede cumplir.
+- **Por qué Navidad se apaga el martes 22 a las 6 p. m.:** los anuncios dicen "pedidos hasta el martes 22 a las 6 p. m.". Seguir pautándolos el 23 sería prometer algo que no se puede cumplir.
 - **El miércoles 23:** el ganador de la prueba sigue un día más solo si su línea cambia a "entrega en enero" (Diseño la cambia en minutos). Si Esperanza prefiere no hacerlo, se cierra todo el 22 y quedan unos $21.400 sin gastar.
 - **Ojo con la prueba:** con $4.000 al día por conjunto son unos $12.000 por lado en 72 horas, así que la lectura del domingo es una señal, no una certeza. Si alguno tiene menos de 5 conversaciones, gana el de menor costo por clic al WhatsApp y se dice así.
 - **Límite de gasto:** hay que revisar el de la cuenta, que está en $407.000, antes de encender.

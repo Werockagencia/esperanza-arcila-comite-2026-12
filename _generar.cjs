@@ -194,7 +194,7 @@ const CAP = {
 
 Cada una trae 80 hojas, mide 19 × 14 cm y tiene la portada plastificada para que dure. Cuestan $45.000.
 
-Solo tengo 22. Las recibo el 23 de diciembre y las entrego a domicilio ese día y el 24 en Cajicá, Chía y Bogotá. Si vives en otra ciudad, te llegan la primera semana de enero, justo para estrenar el año.
+Solo tengo 22. Las recibo el 23 de diciembre y las entrego a domicilio ese día y el 24 en Cajicá, Chía y Bogotá. El domicilio se cobra aparte. Si vives en otra ciudad, te llegan la primera semana de enero, justo para estrenar el año.
 
 Escríbeme por WhatsApp o entra a la tienda (los dos enlaces están en mi perfil) y te aparto la tuya.
 
@@ -223,7 +223,7 @@ Colibrí $150.000
 León $150.000
 Sirena $170.000
 
-Si estás en Cajicá, Chía o Bogotá, te las entrego a domicilio el 23 o el 24 de diciembre. Si estás en otra ciudad, te llegan en enero y sirven como regalo de Año Nuevo.
+Si estás en Cajicá, Chía o Bogotá, te las entrego a domicilio el 23 o el 24 de diciembre. El domicilio se cobra aparte. Si estás en otra ciudad, te llegan en enero y sirven como regalo de Año Nuevo.
 
 Escríbeme por WhatsApp y te cuento cuáles tengo listas, o entra a la tienda (los dos enlaces están en mi perfil).
 
@@ -232,13 +232,13 @@ Escríbeme por WhatsApp y te cuento cuáles tengo listas, o entra a la tienda (l
 Pie de la historia: Llegan el 23 y te las aparto hoy.
 Sticker de enlace: “Ver las libretas” (lleva a la categoría Páginas de Ensueño de la tienda).`,
   h2: `Texto sobre la imagen: El 23 y el 24, en Cajicá, Chía y Bogotá. Santa Claus, $150.000.
-Pie de la historia: Entrego a domicilio. En otras ciudades llega en enero.
+Pie de la historia: Entrego a domicilio (se cobra aparte). En otras ciudades llega en enero.
 Sticker de enlace: “Ver las piezas” (lleva a la tienda).`,
-  ad: `Texto principal: Una libreta que no se parece a ninguna. Cuatro portadas con mis pinturas: Árbol de Navidad, Colibrí, Delfín y Dinosaurio. 80 hojas, $45.000. Solo quedan 22. Las entrego a domicilio el 23 y 24 de diciembre en Cajicá, Chía y Bogotá; en el resto del país llegan en enero.
+  ad: `Texto principal: Una libreta que no se parece a ninguna. Cuatro portadas con mis pinturas: Árbol de Navidad, Colibrí, Delfín y Dinosaurio. 80 hojas, $45.000. Solo quedan 22. Las entrego a domicilio el 23 y 24 de diciembre en Cajicá, Chía y Bogotá; en el resto del país llegan en enero. El domicilio se cobra aparte.
 Titular: La libreta de $45.000
 Botón: Enviar mensaje por WhatsApp
 Públicos: remarketing (visitantes de la tienda, IG y FB en 365 días, quienes escribieron por WhatsApp) y frío pequeño (mujeres de 45 a 64 años en Bogotá, Chía y Cajicá, arte y decoración).`,
-  msg: `Hola, [nombre]. Soy Esperanza Arcila. El 23 de diciembre me llegan mis libretas, con mis pinturas en la portada. Cuestan $45.000 y tengo solo 22. Si prefieres una figura de madera pintada a mano, te muestro tres con su precio. Las entrego a domicilio el 23 y 24 en Cajicá, Chía y Bogotá; en otras ciudades llegan en enero. ¿Cuál te gusta más?`,
+  msg: `Hola, [nombre]. Soy Esperanza Arcila. El 23 de diciembre me llegan mis libretas, con mis pinturas en la portada. Cuestan $45.000 y tengo solo 22. Si prefieres una figura de madera pintada a mano, te muestro tres con su precio. Las entrego a domicilio el 23 y 24 en Cajicá, Chía y Bogotá; en otras ciudades llegan en enero. El domicilio se cobra aparte. ¿Cuál te gusta más?`,
 };
 const esc = s => s.replace(/&/g, '&amp;').replace(/</g, '&lt;');
 const capBox = (id, title, text) => `<div class="capbox"><div class="caphead"><h4>${title}</h4><button class="copy" data-t="${id}" type="button">Copiar texto</button></div><pre id="${id}">${esc(text)}</pre></div>`;
@@ -307,10 +307,10 @@ const s0 = `
     <div class="figs2">${FIG.filter(x => x.g === 'A').map(figCard).join('')}</div>
     <ul class="ticks tight">
      <li><b>Video primero:</b> el anuncio principal es un video de Esperanza pintando; estas imágenes van como variantes de apoyo.</li>
-     <li><b>Entrega a domicilio el 23 y 24</b> en Cajicá, Chía y Bogotá. Fuera de la Sabana no se promete nada antes de Navidad.</li>
+     <li><b>Entrega a domicilio el 23 y 24</b> en Cajicá, Chía y Bogotá. El domicilio se cobra aparte. Fuera de la Sabana no se promete nada antes de Navidad.</li>
      <li><b>Cada pieza la pinta Esperanza a mano, con cupo de Navidad:</b> si hay más pedidos de los que alcanza a entregar el 24, la entrega pasa a enero y se dice en el chat antes de cobrar. En los anuncios: “Entrega a domicilio el 23 y 24” y “pedidos hasta el martes 22”.</li>
      <li><b>La libreta, solo como combo:</b> Árbol más libreta Árbol, $155.000 (por separado $172.500). La libreta llega el 23 por la tarde; si no alcanza, pasa a enero.</li>
-     <li class="flagli">Los anuncios rehechos dicen “pedidos hasta el martes 22”. Si las preguntas de hoy dan otra fecha, se cambia y se regeneran.</li>
+     <li><b>Pedidos hasta el martes 22 a las 6 p. m.</b> para entregar el 23 y 24 (confirmado por Esperanza). El domicilio se cobra aparte.</li>
     </ul>
    </div>
    <div class="card wkB">
@@ -333,7 +333,7 @@ const s0 = `
      <tr><td>Miércoles 23: solo el ganador, con “entrega en enero”</td><td>$21.400</td></tr>
      <tr class="tot"><td>Total, jueves 17 a miércoles 23 (unos $21.400 al día)</td><td>$149.800</td></tr>
     </tbody></table>
-    <p class="small">Navidad se apaga la noche del martes 22, porque los anuncios dicen “pedidos hasta el martes 22”. Si Esperanza no quiere el día 23, se cierra todo el 22 y sobran unos $21.400. Con $4.000 por lado, la prueba del domingo es una señal, no una certeza. Hay que revisar el límite de gasto de la cuenta ($407.000). Las ventas de la página web no se cuentan como retorno de la pauta.</p>
+    <p class="small">Navidad se apaga el martes 22 a las 6 p. m., la hora límite de pedidos que dicen los anuncios. Si Esperanza no quiere el día 23, se cierra todo el 22 y sobran unos $21.400. Con $4.000 por lado, la prueba del domingo es una señal, no una certeza. Hay que revisar el límite de gasto de la cuenta ($407.000). Las ventas de la página web no se cuentan como retorno de la pauta.</p>
    </div>
    <div class="card">
     <h3>Preguntas para hoy</h3>
@@ -407,7 +407,7 @@ const s2c = `
    <div class="hot"><b>23 dic</b><span>llegan a las 3 p. m.</span><small>miércoles</small></div>
   </div>
   <div class="delivery">
-   <div class="dl" style="--c:#0E8C7D"><h3>Entrega a domicilio</h3><p><b>23 y 24 de diciembre</b><br>Cajicá, Chía y Bogotá</p></div>
+   <div class="dl" style="--c:#0E8C7D"><h3>Entrega a domicilio</h3><p><b>23 y 24 de diciembre</b><br>Cajicá, Chía y Bogotá<br>El domicilio se cobra aparte</p></div>
    <div class="dl" style="--c:#C24A0A"><h3>Resto del país</h3><p>Salen el 26 y el 28 de diciembre.<br><b>Llegan la primera semana de enero.</b></p></div>
   </div>
   <p class="honest"><b>Regla de honestidad:</b> desde el primer mensaje se dice la fecha real. Fuera de la Sabana, nunca se promete antes del 24: se vende como regalo de Año Nuevo y agenda 2027.</p>
@@ -483,11 +483,11 @@ const s3b = `
    <div class="card">
     <h3>Lo que se dice</h3>
     <ul class="ticks tight">
-     <li><b>En Cajicá, Chía y Bogotá:</b> entrega a domicilio el 23 y el 24 de diciembre.</li>
+     <li><b>En Cajicá, Chía y Bogotá:</b> entrega a domicilio el 23 y el 24 de diciembre. El domicilio se cobra aparte.</li>
      <li><b>En el resto del país:</b> los envíos llegan en enero. Se ofrecen como regalo de Año Nuevo.</li>
      <li>La figura se pinta a mano: si no está lista, se dice la fecha exacta antes de que la persona pague.</li>
      <li>Nunca se promete llegada antes de Navidad fuera de la Sabana. Los anuncios de Navidad solo se muestran en Cajicá, Chía y Bogotá; desde el 25 el mensaje pasa a Año Nuevo.</li>
-     <li class="flagli">Fecha límite para pedir con entrega el 23 o 24: por confirmar con Esperanza (se sugiere el martes 22, a las 6 p. m.).</li>
+     <li><b>Fecha límite para pedir con entrega el 23 o 24:</b> martes 22 a las 6 p. m. (confirmado por Esperanza).</li>
     </ul>
    </div>
    <div class="card">
@@ -505,7 +505,7 @@ const cal2 = [
   ['Sáb 19', 'Sale la pauta: remarketing con el carrusel de las piezas. Tandas 3 y 4 de mensajes (30 y 11). Historia.'],
   ['Dom 20', 'Historia con una pieza y su precio.'],
   ['Lun 21', 'Historia. Sale el Nº 14 de la parrilla.'],
-  ['Mar 22', 'Un solo recordatorio. Último día para pedir con entrega a domicilio (por confirmar).'],
+  ['Mar 22', 'Un solo recordatorio. Último día para pedir con entrega a domicilio: hasta las 6 p. m.'],
   ['Mié 23', 'Fotos reales con las libretas. Primeras entregas. Historia: “hoy llegaron”.'],
   ['Jue 24', 'Última entrega a domicilio. Historia de Nochebuena sin precio, con el WhatsApp.'],
   ['25 al 31', 'El mensaje pasa a “regalo de Año Nuevo, llega en enero”. Sin historias diarias: dos o tres por semana.'],
